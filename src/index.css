@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+    background-color: #faf7f2;
+    color: #1c1917;
+  }
+  .dark body {
+    background-color: #000000;
+    color: #f4f4f5;
+  }
+}
+
+/* Custom Scrollbar with ANB Brand Tint */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #faf7f2;
+}
+.dark ::-webkit-scrollbar-track {
+  background: #000000;
+}
+::-webkit-scrollbar-thumb {
+  background: #d6cebf;
+  border-radius: 3px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #27272a;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0e75c6;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #0e75c6;
+}
+
+/* Bento Card with Warm Cream Light Mode and Obsidian Dark Mode */
+.bento-card {
+  background-color: #ffffff;
+  border: 1px solid #e7e0d3;
+  border-radius: 1.25rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 20px -2px rgba(120, 113, 108, 0.05);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.dark .bento-card {
+  background-color: #09090b;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: none;
+}
+
+.bento-card:hover {
+  border-color: #0e75c6;
+  transform: translateY(-2px);
+  box-shadow: 0 16px 30px -10px rgba(14, 117, 198, 0.12);
+}
+
+.dark .bento-card:hover {
+  border-color: rgba(14, 117, 198, 0.4);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.8), 0 0 30px -10px rgba(14, 117, 198, 0.2);
+}
+
+/* Mono Metadata Pill */
+.mono-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border-radius: 9999px;
+  background: #f2ece1;
+  border: 1px solid #e2d8c7;
+  color: #57534e;
+}
+
+.dark .mono-tag {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #a1a1aa;
+}
+
+/* Brand Accent Tags */
+.brand-blue-tag {
+  background: rgba(14, 117, 198, 0.08);
+  border: 1px solid rgba(14, 117, 198, 0.25);
+  color: #0e75c6;
+}
+.dark .brand-blue-tag {
+  background: rgba(14, 117, 198, 0.15);
+  border: 1px solid rgba(14, 117, 198, 0.35);
+  color: #3894db;
+}
+
+.brand-red-tag {
+  background: rgba(233, 27, 39, 0.08);
+  border: 1px solid rgba(233, 27, 39, 0.25);
+  color: #e91b27;
+}
+.dark .brand-red-tag {
+  background: rgba(233, 27, 39, 0.15);
+  border: 1px solid rgba(233, 27, 39, 0.35);
+  color: #f04c56;
+}
+
+.brand-yellow-tag {
+  background: rgba(253, 213, 4, 0.15);
+  border: 1px solid rgba(212, 178, 2, 0.4);
+  color: #9c7200;
+}
+.dark .brand-yellow-tag {
+  background: rgba(253, 213, 4, 0.12);
+  border: 1px solid rgba(253, 213, 4, 0.3);
+  color: #fdd504;
+}
+
+/* Subtle Warm Dot Grid Background with Brand Hue */
+.together-grid {
+  background-size: 28px 28px;
+  background-image: 
+    radial-gradient(circle, rgba(14, 117, 198, 0.08) 1px, transparent 1px);
+}
+
+.dark .together-grid {
+  background-image: 
+    radial-gradient(circle, rgba(14, 117, 198, 0.1) 1px, transparent 1px);
+}
